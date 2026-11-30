@@ -2233,51 +2233,6 @@
   },
   {
     "platform": "hackerone",
-    "program": "Weblate",
-    "program_url": "https://hackerone.com/weblate",
-    "repo_url": "https://github.com/WeblateOrg/docker",
-    "repo_host": "github.com",
-    "org": "WeblateOrg",
-    "repo_name": "docker"
-  },
-  {
-    "platform": "hackerone",
-    "program": "Weblate",
-    "program_url": "https://hackerone.com/weblate",
-    "repo_url": "https://github.com/WeblateOrg/translation-finder",
-    "repo_host": "github.com",
-    "org": "WeblateOrg",
-    "repo_name": "translation-finder"
-  },
-  {
-    "platform": "hackerone",
-    "program": "Weblate",
-    "program_url": "https://hackerone.com/weblate",
-    "repo_url": "https://github.com/WeblateOrg/weblate",
-    "repo_host": "github.com",
-    "org": "WeblateOrg",
-    "repo_name": "weblate"
-  },
-  {
-    "platform": "hackerone",
-    "program": "Weblate",
-    "program_url": "https://hackerone.com/weblate",
-    "repo_url": "https://github.com/WeblateOrg/website",
-    "repo_host": "github.com",
-    "org": "WeblateOrg",
-    "repo_name": "website"
-  },
-  {
-    "platform": "hackerone",
-    "program": "Weblate",
-    "program_url": "https://hackerone.com/weblate",
-    "repo_url": "https://github.com/WeblateOrg/wlc",
-    "repo_host": "github.com",
-    "org": "WeblateOrg",
-    "repo_name": "wlc"
-  },
-  {
-    "platform": "hackerone",
     "program": "Discourse",
     "program_url": "https://hackerone.com/discourse",
     "repo_url": "https://github.com/discourse/discourse",
@@ -2878,6 +2833,15 @@
     "repo_host": "github.com",
     "org": "RedBullSecurity",
     "repo_name": "3eb88debcb01759eccf65ec2b799b340"
+  },
+  {
+    "platform": "intigriti",
+    "program": "Uphold",
+    "program_url": "https://www.intigriti.com/programs/Uphold/upholdcom/detail",
+    "repo_url": "https://github.com/uphold/*",
+    "repo_host": "github.com",
+    "org": "uphold",
+    "repo_name": "*"
   },
   {
     "platform": "yeswehack",
