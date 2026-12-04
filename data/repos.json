@@ -2620,6 +2620,15 @@
   },
   {
     "platform": "intigriti",
+    "program": "DigitalOcean",
+    "program_url": "https://www.intigriti.com/programs/digitalocean/digitalocean/detail",
+    "repo_url": "https://github.com/digitalocean/terraform-provider-digitalocean",
+    "repo_host": "github.com",
+    "org": "digitalocean",
+    "repo_name": "terraform-provider-digitalocean"
+  },
+  {
+    "platform": "intigriti",
     "program": "European Space Agency (ESA) VDP",
     "program_url": "https://www.intigriti.com/programs/europeanspaceagency/europeanspaceagencyvdp/detail",
     "repo_url": "https://github.com/ESA",
@@ -2716,6 +2725,24 @@
     "repo_host": "github.com",
     "org": "grafana",
     "repo_name": "*"
+  },
+  {
+    "platform": "intigriti",
+    "program": "KiloCode Vulnerability Disclosure Program",
+    "program_url": "https://www.intigriti.com/programs/anacondainc/kilocodevulnerabilitydisclosureprogram/detail",
+    "repo_url": "https://github.com/Kilo-Org/cloud",
+    "repo_host": "github.com",
+    "org": "Kilo-Org",
+    "repo_name": "cloud"
+  },
+  {
+    "platform": "intigriti",
+    "program": "KiloCode Vulnerability Disclosure Program",
+    "program_url": "https://www.intigriti.com/programs/anacondainc/kilocodevulnerabilitydisclosureprogram/detail",
+    "repo_url": "https://github.com/Kilo-Org/kilocode",
+    "repo_host": "github.com",
+    "org": "Kilo-Org",
+    "repo_name": "kilocode"
   },
   {
     "platform": "intigriti",
