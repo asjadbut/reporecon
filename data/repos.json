@@ -822,6 +822,15 @@
     "platform": "hackerone",
     "program": "Circle",
     "program_url": "https://hackerone.com/circle-bbp",
+    "repo_url": "https://github.com/circlefin/stablecoin-canton",
+    "repo_host": "github.com",
+    "org": "circlefin",
+    "repo_name": "stablecoin-canton"
+  },
+  {
+    "platform": "hackerone",
+    "program": "Circle",
+    "program_url": "https://hackerone.com/circle-bbp",
     "repo_url": "https://github.com/circlefin/stablecoin-evm",
     "repo_host": "github.com",
     "org": "circlefin",
@@ -2359,33 +2368,6 @@
   },
   {
     "platform": "hackerone",
-    "program": "Basecamp",
-    "program_url": "https://hackerone.com/basecamp",
-    "repo_url": "https://github.com/basecamp/once-campfire",
-    "repo_host": "github.com",
-    "org": "basecamp",
-    "repo_name": "once-campfire"
-  },
-  {
-    "platform": "hackerone",
-    "program": "Basecamp",
-    "program_url": "https://hackerone.com/basecamp",
-    "repo_url": "https://github.com/basecamp/trix",
-    "repo_host": "github.com",
-    "org": "basecamp",
-    "repo_name": "trix"
-  },
-  {
-    "platform": "hackerone",
-    "program": "Basecamp",
-    "program_url": "https://hackerone.com/basecamp",
-    "repo_url": "https://github.com/basecamp/writebook",
-    "repo_host": "github.com",
-    "org": "basecamp",
-    "repo_name": "writebook"
-  },
-  {
-    "platform": "hackerone",
     "program": "Shopify",
     "program_url": "https://hackerone.com/shopify",
     "repo_url": "https://github.com/Shopify/*",
@@ -2833,6 +2815,15 @@
     "repo_host": "github.com",
     "org": "RedBullSecurity",
     "repo_name": "3eb88debcb01759eccf65ec2b799b340"
+  },
+  {
+    "platform": "intigriti",
+    "program": "Uphold",
+    "program_url": "https://www.intigriti.com/programs/Uphold/upholdcom/detail",
+    "repo_url": "https://github.com/uphold/*",
+    "repo_host": "github.com",
+    "org": "uphold",
+    "repo_name": "*"
   },
   {
     "platform": "yeswehack",
