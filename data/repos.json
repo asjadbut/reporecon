@@ -786,10 +786,37 @@
     "platform": "hackerone",
     "program": "Circle",
     "program_url": "https://hackerone.com/circle-bbp",
+    "repo_url": "https://github.com/circlefin/fee-orchestrator-contracts",
+    "repo_host": "github.com",
+    "org": "circlefin",
+    "repo_name": "fee-orchestrator-contracts"
+  },
+  {
+    "platform": "hackerone",
+    "program": "Circle",
+    "program_url": "https://hackerone.com/circle-bbp",
+    "repo_url": "https://github.com/circlefin/hyperevm-circle-contracts",
+    "repo_host": "github.com",
+    "org": "circlefin",
+    "repo_name": "hyperevm-circle-contracts"
+  },
+  {
+    "platform": "hackerone",
+    "program": "Circle",
+    "program_url": "https://hackerone.com/circle-bbp",
     "repo_url": "https://github.com/circlefin/noble-fiattokenfactory",
     "repo_host": "github.com",
     "org": "circlefin",
     "repo_name": "noble-fiattokenfactory"
+  },
+  {
+    "platform": "hackerone",
+    "program": "Circle",
+    "program_url": "https://hackerone.com/circle-bbp",
+    "repo_url": "https://github.com/circlefin/seizure-registry-contracts",
+    "repo_host": "github.com",
+    "org": "circlefin",
+    "repo_name": "seizure-registry-contracts"
   },
   {
     "platform": "hackerone",
@@ -808,6 +835,15 @@
     "repo_host": "github.com",
     "org": "circlefin",
     "repo_name": "solana-gateway-contracts"
+  },
+  {
+    "platform": "hackerone",
+    "program": "Circle",
+    "program_url": "https://hackerone.com/circle-bbp",
+    "repo_url": "https://github.com/circlefin/sponsored-cctp-extension-contracts",
+    "repo_host": "github.com",
+    "org": "circlefin",
+    "repo_name": "sponsored-cctp-extension-contracts"
   },
   {
     "platform": "hackerone",
@@ -1078,6 +1114,15 @@
     "repo_host": "github.com",
     "org": "USStateDept",
     "repo_name": ""
+  },
+  {
+    "platform": "hackerone",
+    "program": "Vercel",
+    "program_url": "https://hackerone.com/vercel",
+    "repo_url": "https://github.com/vercel-labs/**",
+    "repo_host": "github.com",
+    "org": "vercel-labs",
+    "repo_name": "**"
   },
   {
     "platform": "hackerone",
@@ -2215,6 +2260,51 @@
   },
   {
     "platform": "hackerone",
+    "program": "Weblate",
+    "program_url": "https://hackerone.com/weblate",
+    "repo_url": "https://github.com/WeblateOrg/docker",
+    "repo_host": "github.com",
+    "org": "WeblateOrg",
+    "repo_name": "docker"
+  },
+  {
+    "platform": "hackerone",
+    "program": "Weblate",
+    "program_url": "https://hackerone.com/weblate",
+    "repo_url": "https://github.com/WeblateOrg/translation-finder",
+    "repo_host": "github.com",
+    "org": "WeblateOrg",
+    "repo_name": "translation-finder"
+  },
+  {
+    "platform": "hackerone",
+    "program": "Weblate",
+    "program_url": "https://hackerone.com/weblate",
+    "repo_url": "https://github.com/WeblateOrg/weblate",
+    "repo_host": "github.com",
+    "org": "WeblateOrg",
+    "repo_name": "weblate"
+  },
+  {
+    "platform": "hackerone",
+    "program": "Weblate",
+    "program_url": "https://hackerone.com/weblate",
+    "repo_url": "https://github.com/WeblateOrg/website",
+    "repo_host": "github.com",
+    "org": "WeblateOrg",
+    "repo_name": "website"
+  },
+  {
+    "platform": "hackerone",
+    "program": "Weblate",
+    "program_url": "https://hackerone.com/weblate",
+    "repo_url": "https://github.com/WeblateOrg/wlc",
+    "repo_host": "github.com",
+    "org": "WeblateOrg",
+    "repo_name": "wlc"
+  },
+  {
+    "platform": "hackerone",
     "program": "Discourse",
     "program_url": "https://hackerone.com/discourse",
     "repo_url": "https://github.com/discourse/discourse",
@@ -2266,6 +2356,15 @@
     "repo_host": "github.com",
     "org": "plaid",
     "repo_name": "react-plaid-link"
+  },
+  {
+    "platform": "hackerone",
+    "program": "Brave Software",
+    "program_url": "https://hackerone.com/brave",
+    "repo_url": "https://github.com/brave/*,",
+    "repo_host": "github.com",
+    "org": "brave",
+    "repo_name": "*,"
   },
   {
     "platform": "hackerone",
@@ -2365,6 +2464,33 @@
     "repo_host": "github.com",
     "org": "revive-adserver",
     "repo_name": "revive-adserver"
+  },
+  {
+    "platform": "hackerone",
+    "program": "Basecamp",
+    "program_url": "https://hackerone.com/basecamp",
+    "repo_url": "https://github.com/basecamp/once-campfire",
+    "repo_host": "github.com",
+    "org": "basecamp",
+    "repo_name": "once-campfire"
+  },
+  {
+    "platform": "hackerone",
+    "program": "Basecamp",
+    "program_url": "https://hackerone.com/basecamp",
+    "repo_url": "https://github.com/basecamp/trix",
+    "repo_host": "github.com",
+    "org": "basecamp",
+    "repo_name": "trix"
+  },
+  {
+    "platform": "hackerone",
+    "program": "Basecamp",
+    "program_url": "https://hackerone.com/basecamp",
+    "repo_url": "https://github.com/basecamp/writebook",
+    "repo_host": "github.com",
+    "org": "basecamp",
+    "repo_name": "writebook"
   },
   {
     "platform": "hackerone",
@@ -2815,15 +2941,6 @@
     "repo_host": "github.com",
     "org": "RedBullSecurity",
     "repo_name": "3eb88debcb01759eccf65ec2b799b340"
-  },
-  {
-    "platform": "intigriti",
-    "program": "Uphold",
-    "program_url": "https://www.intigriti.com/programs/Uphold/upholdcom/detail",
-    "repo_url": "https://github.com/uphold/*",
-    "repo_host": "github.com",
-    "org": "uphold",
-    "repo_name": "*"
   },
   {
     "platform": "yeswehack",
