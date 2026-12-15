@@ -901,6 +901,15 @@
   },
   {
     "platform": "hackerone",
+    "program": "Tools for Humanity",
+    "program_url": "https://hackerone.com/toolsforhumanity",
+    "repo_url": "https://github.com/worldfnd/provekit",
+    "repo_host": "github.com",
+    "org": "worldfnd",
+    "repo_name": "provekit"
+  },
+  {
+    "platform": "hackerone",
     "program": "OKG",
     "program_url": "https://hackerone.com/okg",
     "repo_url": "https://github.com/okx/go-wallet-sdk",
@@ -1909,60 +1918,6 @@
   },
   {
     "platform": "hackerone",
-    "program": "Matomo",
-    "program_url": "https://hackerone.com/matomo",
-    "repo_url": "https://github.com/innocraft",
-    "repo_host": "github.com",
-    "org": "innocraft",
-    "repo_name": ""
-  },
-  {
-    "platform": "hackerone",
-    "program": "Matomo",
-    "program_url": "https://hackerone.com/matomo",
-    "repo_url": "https://github.com/matomo-org",
-    "repo_host": "github.com",
-    "org": "matomo-org",
-    "repo_name": ""
-  },
-  {
-    "platform": "hackerone",
-    "program": "Matomo",
-    "program_url": "https://hackerone.com/matomo",
-    "repo_url": "https://github.com/matomo-org/developer-documentation",
-    "repo_host": "github.com",
-    "org": "matomo-org",
-    "repo_name": "developer-documentation"
-  },
-  {
-    "platform": "hackerone",
-    "program": "Matomo",
-    "program_url": "https://hackerone.com/matomo",
-    "repo_url": "https://github.com/matomo-org/docker",
-    "repo_host": "github.com",
-    "org": "matomo-org",
-    "repo_name": "docker"
-  },
-  {
-    "platform": "hackerone",
-    "program": "Matomo",
-    "program_url": "https://hackerone.com/matomo",
-    "repo_url": "https://github.com/matomo-org/matomo",
-    "repo_host": "github.com",
-    "org": "matomo-org",
-    "repo_name": "matomo"
-  },
-  {
-    "platform": "hackerone",
-    "program": "Matomo",
-    "program_url": "https://hackerone.com/matomo",
-    "repo_url": "https://github.com/matomo-org/tracker-proxy",
-    "repo_host": "github.com",
-    "org": "matomo-org",
-    "repo_name": "tracker-proxy"
-  },
-  {
-    "platform": "hackerone",
     "program": "Chainlink",
     "program_url": "https://hackerone.com/chainlink",
     "repo_url": "https://github.com/smartcontractkit/chainlink",
@@ -2149,6 +2104,15 @@
     "repo_host": "github.com",
     "org": "plaid",
     "repo_name": "react-plaid-link"
+  },
+  {
+    "platform": "hackerone",
+    "program": "Brave Software",
+    "program_url": "https://hackerone.com/brave",
+    "repo_url": "https://github.com/brave/*,",
+    "repo_host": "github.com",
+    "org": "brave",
+    "repo_name": "*,"
   },
   {
     "platform": "hackerone",
