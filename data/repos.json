@@ -165,6 +165,15 @@
     "platform": "bugcrowd",
     "program": "Mattermost Public Bug Bounty Engagement ",
     "program_url": "https://bugcrowd.com/engagements/mattermost-mbb-public",
+    "repo_url": "https://github.com/mattermost/mattermost",
+    "repo_host": "github.com",
+    "org": "mattermost",
+    "repo_name": "mattermost"
+  },
+  {
+    "platform": "bugcrowd",
+    "program": "Mattermost Public Bug Bounty Engagement ",
+    "program_url": "https://bugcrowd.com/engagements/mattermost-mbb-public",
     "repo_url": "https://github.com/mattermost/mattermost-plugin-jira",
     "repo_host": "github.com",
     "org": "mattermost",
@@ -2077,15 +2086,6 @@
     "repo_host": "github.com",
     "org": "plaid",
     "repo_name": "react-plaid-link"
-  },
-  {
-    "platform": "hackerone",
-    "program": "Brave Software",
-    "program_url": "https://hackerone.com/brave",
-    "repo_url": "https://github.com/brave/*,",
-    "repo_host": "github.com",
-    "org": "brave",
-    "repo_name": "*,"
   },
   {
     "platform": "hackerone",
