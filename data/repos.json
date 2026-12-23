@@ -136,6 +136,15 @@
   },
   {
     "platform": "bugcrowd",
+    "program": "SecureDrop",
+    "program_url": "https://bugcrowd.com/engagements/freedomofpress",
+    "repo_url": "https://github.com/freedomofpress/dangerzone",
+    "repo_host": "github.com",
+    "org": "freedomofpress",
+    "repo_name": "dangerzone"
+  },
+  {
+    "platform": "bugcrowd",
     "program": "Immutable Bug Bounty",
     "program_url": "https://bugcrowd.com/engagements/immutable",
     "repo_url": "https://github.com/immutable/ts-immutable-sdk/tree/main/packages/passport",
@@ -1987,51 +1996,6 @@
     "repo_host": "github.com",
     "org": "backstage",
     "repo_name": "backstage"
-  },
-  {
-    "platform": "hackerone",
-    "program": "Weblate",
-    "program_url": "https://hackerone.com/weblate",
-    "repo_url": "https://github.com/WeblateOrg/docker",
-    "repo_host": "github.com",
-    "org": "WeblateOrg",
-    "repo_name": "docker"
-  },
-  {
-    "platform": "hackerone",
-    "program": "Weblate",
-    "program_url": "https://hackerone.com/weblate",
-    "repo_url": "https://github.com/WeblateOrg/translation-finder",
-    "repo_host": "github.com",
-    "org": "WeblateOrg",
-    "repo_name": "translation-finder"
-  },
-  {
-    "platform": "hackerone",
-    "program": "Weblate",
-    "program_url": "https://hackerone.com/weblate",
-    "repo_url": "https://github.com/WeblateOrg/weblate",
-    "repo_host": "github.com",
-    "org": "WeblateOrg",
-    "repo_name": "weblate"
-  },
-  {
-    "platform": "hackerone",
-    "program": "Weblate",
-    "program_url": "https://hackerone.com/weblate",
-    "repo_url": "https://github.com/WeblateOrg/website",
-    "repo_host": "github.com",
-    "org": "WeblateOrg",
-    "repo_name": "website"
-  },
-  {
-    "platform": "hackerone",
-    "program": "Weblate",
-    "program_url": "https://hackerone.com/weblate",
-    "repo_url": "https://github.com/WeblateOrg/wlc",
-    "repo_host": "github.com",
-    "org": "WeblateOrg",
-    "repo_name": "wlc"
   },
   {
     "platform": "hackerone",
