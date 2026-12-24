@@ -2323,15 +2323,6 @@
   },
   {
     "platform": "hackerone",
-    "program": "Slack",
-    "program_url": "https://hackerone.com/slack",
-    "repo_url": "https://github.com/slackhq/nebula",
-    "repo_host": "github.com",
-    "org": "slackhq",
-    "repo_name": "nebula"
-  },
-  {
-    "platform": "hackerone",
     "program": "Ruby on Rails",
     "program_url": "https://hackerone.com/rails",
     "repo_url": "https://github.com/rails/rails",
